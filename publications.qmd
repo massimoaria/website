@@ -138,3 +138,11 @@ For a complete list, please visit my <a href="https://scholar.google.com/citatio
 14. Della Corte V., Aria M. (2014). **Why strategic networks often fail. Some empirical evidence from the area of Naples**. *Tourism Management*, 45, 3–15, <a href="https://doi.org/10.1016/j.tourman.2014.03.010" target="_blank"> DOI: 10.1016/j.tourman.2014.03.010</a>.
 
 15. Galante, F., Mauriello, F., Montella, A., Pernetti, M., Aria, M., & D’Ambrosio, A. (2010). **Traffic calming along rural highways crossing small urban communities: Driving simulator experiment**. *Accident Analysis & Prevention*, 42(6), 1585-1594, <a href="https://doi.org/10.1016/j.aap.2010.03.017" target="_blank"> DOI: 10.1016/j.aap.2010.03.017</a>.
+
+---
+
+## Preprints
+
+1. Aria, M., Cuccurullo, C., & Spano, M. (2026). **Multiplex coupling: Connecting the intellectual base and the topics of a research field**. *arXiv preprint* arXiv:2610.21858, <a href="https://doi.org/10.48550/arXiv.2610.21858" target="_blank"> DOI: 10.48550/arXiv.2610.21858</a>.
+
+2. Aria, M., Gnasso, A., & Iorio, C. (2026). **A Family of Divergence Measures for Evaluating the Reconstruction Quality of Explainable Ensemble Trees**. *arXiv preprint* arXiv:2605.19618, <a href="https://doi.org/10.48550/arXiv.2605.19618" target="_blank"> DOI: 10.48550/arXiv.2605.19618</a>.

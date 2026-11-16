@@ -49,6 +49,7 @@ Sono Coordinatore scientifico della <a href="https://bibliometrix.org/sssm/" tar
 
 ## Ruoli accademici e istituzionali
 
+- Dal novembre 2026, **Referente del Rettore per la Gestione e analisi dei dati e scientometria** dell'Università di Napoli Federico II (mandato rettorale 2026–2032)
 - Membro del collegio del **Dottorato in Economia di Napoli**
 - Per oltre 20 anni membro del collegio dei **Dottorati in Statistica Computazionale** e in **Scienze Sociali e Statistica**
 - Dal 2019, membro del consiglio della **Laurea Magistrale in Data Science** e in **Economia** (curriculum: *Data Scientist for Economics*)

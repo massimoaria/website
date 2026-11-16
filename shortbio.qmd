@@ -48,6 +48,7 @@ I am the Scientific Coordinator of the <a href="https://bibliometrix.org/sssm/" 
 
 ## Academic and Institutional Roles
 
+- Since November 2026, **Rector's Advisor for Data Management and Analysis and Scientometrics** at the University of Naples Federico II (2026–2032 rectoral term)
 - Board member of the **Naples Ph.D. Program in Economics**
 - Board member for over 20 years of the **Ph.D. programs in Computational Statistics** and **Social Sciences and Statistics**
 - Since 2019, board member of the **Master's degree in Data Science** and in **Economics** (curriculum: *Data Scientist for Economics*)

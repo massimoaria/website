@@ -55,6 +55,7 @@ bibl_display <- fmt_floor(metrics_cran_total("bibliometrix"), 10000)
 
 ### Ruoli in corso
 
+- **Referente del Rettore per la Gestione e analisi dei dati e scientometria**, Università di Napoli Federico II (nomina del novembre 2026, per il mandato rettorale 2026–2032)
 - **Membro della Giunta**, Dipartimento di Scienze Economiche e Statistiche
 - **Membro eletto del Consiglio della Scuola delle Scienze Umane e Sociali**, Università di Napoli Federico II, in rappresentanza del Dipartimento di Scienze Economiche e Statistiche (dal 2026)
 - **Membro della Commissione Ricerca**, Dipartimento di Scienze Economiche e Statistiche
