@@ -1,12 +1,12 @@
 {
-  "cv_sha256": "07469484d8c2349e43fe02be8db8cfe2cd6507454fcc66f8ec87192f69f3d68d",
+  "cv_sha256": "c4230b4759d37d0f3a1cf2c48e37d9a3adcda5590ee077a6d4c277f52be12450",
   "sections": {
     "projects": "ddbf91866ee298bd2def5e874eecc131ffb2776f6f048a98731091641927b562",
     "conferences": "06276bbff8ee51fb10d0f27a7080fb8b3e3fd358fc8d89dfdc02d6f5b05ed372",
-    "roles": "3530af9de9706e07433ed990ad482e2c33173311821755bfb9772f67cbefc3b8",
+    "roles": "692073906560c7b4f7add676a4a00b77d933c4e5968607fb5564168c91a1c68a",
     "teaching": "50cccf7452ef847551dde425303a1089d1b36ad288f3b13109d4c9ca60fa8786"
   },
-  "synced_at": "2026-11-16T11:18:57",
+  "synced_at": "2026-11-16T11:30:38",
   "sources": [
     "CV_Massimo_Aria_moderncv_EN.tex",
     "CV_Massimo_Aria_moderncv.tex"

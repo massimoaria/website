@@ -54,7 +54,7 @@ bibl_display <- fmt_floor(metrics_cran_total("bibliometrix"), 10000)
 
 ### Ongoing Roles
 
-- **Rector's Advisor for Data Management and Analysis and Scientometrics**, University of Naples Federico II (appointed November 2026, for the 2026–2032 rectoral term)
+- **Rector's Advisor for Data Management and Analysis and Scientometrics**, University of Naples Federico II, within the strategic area *Digital Transformation, Artificial Intelligence and Data* (<a href="https://www.unina.it/documents/d/guest/DR_2026_4395_Delega_Trasformazione_Digitale" target="_blank">Rectoral Decree no. 4395</a>, 6 November 2026, until August 2032)
 - **Member of the Executive Board**, Department of Economics and Statistics
 - **Elected member of the Council of the School of Human and Social Sciences**, University of Naples Federico II, representing the Department of Economics and Statistics (since 2026)
 - **Member of the Research Committee**, Department of Economics and Statistics
