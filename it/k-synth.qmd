@@ -1,0 +1,54 @@
+---
+title: "K-Synth Lab"
+description: "Spin-off accademico dell'Università degli Studi di Napoli Federico II"
+lang: it
+format: html
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+#| label: ksynth-metrics
+#| echo: false
+
+source("_metrics.R")
+bibl_display <- fmt_compact(metrics_cran_total("bibliometrix"))
+```
+
+<span class="eyebrow">Spin-off accademico · Università degli Studi di Napoli Federico II</span>
+
+<p class="lede">K-Synth è uno spin-off accademico dell'Università degli Studi di Napoli Federico II, fondato nel 2021 insieme a Corrado Cuccurullo. Trasferisce a università, imprese e pubbliche amministrazioni i metodi sviluppati dal gruppo di ricerca in bibliometria e science mapping.</p>
+
+## Missione
+
+K-Synth si definisce una *science-centric knowledge factory*. Opera all'intersezione tra bibliometria, scientometria e informetria e impiega metodi quantitativi, statistici e di data science per trasformare grandi volumi di dati eterogenei in conoscenza utilizzabile. Ricopro il ruolo di **Chief Data Science Officer**; Corrado Cuccurullo ne è CEO.
+
+## Aree di attività
+
+::: {.catalogue-entry}
+<h3 class="catalogue-entry__title">Bibliometrix</h3>
+<div class="catalogue-entry__meta">Pacchetto R open-source · `r bibl_display`+ installazioni</div>
+La toolbox open-source per il science mapping al centro delle attività del Lab, insieme alla web-app Biblioshiny e alle estensioni Biblio AI. → <a href="software.qmd">Software</a>
+:::
+
+::: {.catalogue-entry}
+<h3 class="catalogue-entry__title">K-Education</h3>
+<div class="catalogue-entry__meta">Formazione</div>
+Seminari dottorali, workshop e la <a href="https://bibliometrix.org/sssm/" target="_blank">Summer School in Science Mapping (SSSM)</a>.
+:::
+
+::: {.catalogue-entry}
+<h3 class="catalogue-entry__title">K-Consulting</h3>
+<div class="catalogue-entry__meta">Consulenza basata sull'evidenza</div>
+Analisi basate sull'evidenza a supporto delle decisioni strategiche e gestionali.
+:::
+
+::: {.catalogue-entry}
+<h3 class="catalogue-entry__title">K-Products</h3>
+<div class="catalogue-entry__meta">Strumenti di knowledge intelligence</div>
+Atlanti tematici (K-Atlas), banche dati di evidenze (K-Evid), mappatura dei brevetti (K-PM), analisi della performance scientifica (K-iMetrics) e strumenti di intelligenza artificiale (K-4Off).
+:::
+
+→ <a href="https://www.bibliometrix.org/k-synth-lab/" target="_blank">bibliometrix.org/k-synth-lab</a>

@@ -25,6 +25,7 @@ bibl_display <- fmt_compact(metrics_cran_total("bibliometrix"))
 <h3 class="catalogue-entry__title">Bibliometrix</h3>
 <div class="catalogue-entry__meta">Pacchetto R · CRAN · `r bibl_display`+ installazioni</div>
 Una toolbox completa per il science mapping e l'analisi bibliometrica. Supporta l'intero flusso di lavoro: importazione dei dati, analisi descrittiva, mappatura concettuale e di rete e visualizzazione.<br>
+Sviluppato e mantenuto nell'ambito del <a href="k-synth.qmd">K-Synth Lab</a>.<br>
 → <a href="https://www.bibliometrix.org" target="_blank">bibliometrix.org</a>
 :::
 

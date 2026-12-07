@@ -46,7 +46,7 @@ bibl_display <- fmt_floor(metrics_cran_total("bibliometrix"), 10000)
 
 ## Research Leadership
 
-- **Co-founder**, <a href="https://www.k-synth.com" target="_blank">K-Synth srl</a> — Academic spin-off specialised in knowledge extraction and intelligence from large-scale heterogeneous data (2021–present)
+- **Co-founder and Chief Data Science Officer**, <a href="https://www.bibliometrix.org/k-synth-lab/" target="_blank">K-Synth srl</a> — Academic spin-off of the University of Naples Federico II, specialised in knowledge extraction and intelligence from large-scale heterogeneous data (2021–present)
 - **Co-coordinator**, PMP Lab — Performance Measurement & Management in Professions, Dept. of Economics and Statistics, Federico II (2019–present)
 - **Coordinator**, Bibliometrics & Science Mapping Research Group — Federico II & Univ. L. Vanvitelli (2010–present). <a href="https://www.bibliometrix.org" target="_blank">www.bibliometrix.org</a>
 

@@ -40,7 +40,7 @@ My main research fields include **bibliometrics**, **science mapping**, **system
 
 I have authored more than **200 peer-reviewed scientific articles**, of which **38** have been classified as "A" (top tier) in scientific area 13 (Economics and Statistics) by **ANVUR** (Italian Agency of University Research Evaluation).
 
-I am the co-founder of the <a href="https://www.k-synth.com" target="_blank">**K-Synth Academic Spin-off**</a>, a science-centric information and intelligence start-up focused on the extraction and analysis of knowledge from large volumes of heterogeneous data through quantitative, statistical, and data-science methods.
+I am co-founder and Chief Data Science Officer of <a href="https://www.bibliometrix.org/k-synth-lab/" target="_blank">**K-Synth**</a>, an academic spin-off of the University of Naples Federico II: a science-centric information and intelligence start-up focused on the extraction and analysis of knowledge from large volumes of heterogeneous data through quantitative, statistical, and data-science methods.
 
 I am the Scientific Coordinator of the <a href="https://bibliometrix.org/sssm/" target="_blank">**Summer School in Science Mapping (SSSM)**</a> and a faculty member of the <a href="https://esss.info/" target="_blank">**European Summer School of Scientometrics (ESSS)**</a>.
 

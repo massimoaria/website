@@ -41,7 +41,7 @@ I miei principali ambiti di ricerca comprendono **bibliometria**, **science mapp
 
 Sono autore di oltre **200 articoli scientifici peer-reviewed**, di cui **38** classificati come "A" (fascia alta) nell'area scientifica 13 (Scienze Economiche e Statistiche) dall'**ANVUR** (Agenzia Nazionale di Valutazione del Sistema Universitario e della Ricerca).
 
-Sono co-fondatore dello <a href="https://www.k-synth.com" target="_blank">**spin-off accademico K-Synth**</a>, una start-up di informazione e intelligence science-centric focalizzata sull'estrazione e l'analisi della conoscenza da grandi volumi di dati eterogenei attraverso metodi quantitativi, statistici e di data science.
+Sono co-fondatore e Chief Data Science Officer di <a href="https://www.bibliometrix.org/k-synth-lab/" target="_blank">**K-Synth**</a>, spin-off accademico dell'Università degli Studi di Napoli Federico II: una start-up di informazione e intelligence science-centric focalizzata sull'estrazione e l'analisi della conoscenza da grandi volumi di dati eterogenei attraverso metodi quantitativi, statistici e di data science.
 
 Sono Coordinatore scientifico della <a href="https://bibliometrix.org/sssm/" target="_blank">**Summer School in Science Mapping (SSSM)**</a> e membro del corpo docente della <a href="https://esss.info/" target="_blank">**European Summer School of Scientometrics (ESSS)**</a>.
 

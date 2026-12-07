@@ -32,6 +32,8 @@ website:
             file: conferences.qmd
           - text: Software
             file: software.qmd
+          - text: K-Synth Lab
+            file: k-synth.qmd
           - text: Statistics
             file: statistics.qmd
       - text: Teaching

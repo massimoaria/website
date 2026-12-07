@@ -45,7 +45,7 @@ bibl_display  <- fmt_compact(metrics_cran_total("bibliometrix"))
 <dl class="folio__meta">
 <dt>Ambiti</dt><dd>Bibliometria · Science mapping · Machine learning · Text mining</dd>
 <dt>Dipartimento</dt><dd>Scienze Economiche e Statistiche</dd>
-<dt>Spin-off</dt><dd>K-Synth srl, co-fondatore</dd>
+<dt>Spin-off</dt><dd><a href="k-synth.qmd">K-Synth srl</a>, co-fondatore</dd>
 <dt>Software</dt><dd><em>bibliometrix</em> · <em>biblioshiny</em> · <em>TALL</em> · <em>openalexR</em></dd>
 </dl>
 :::
@@ -76,7 +76,7 @@ bibl_display  <- fmt_compact(metrics_cran_total("bibliometrix"))
 Benvenuti. Sono professore ordinario di Statistica per le Scienze Sociali presso il Dipartimento di Scienze Economiche e Statistiche dell'Università degli Studi di Napoli Federico II. La mia ricerca si colloca all'incrocio tra **bibliometria**, **science mapping**, **text mining**, **modellistica statistica** e **machine learning**.
 :::
 
-Sono autore di oltre `r pubs_display` articoli scientifici e creatore di diversi pacchetti R open-source, tra cui il diffusissimo [bibliometrix](https://www.bibliometrix.org) — con più di `r bibl_display` installazioni in tutto il mondo — e [TALL](https://github.com/massimoaria/tall), un ambiente interattivo per l'analisi testuale. Sono co-fondatore di [K-Synth](https://www.k-synth.com), uno spin-off accademico dedicato a trasformare i dati in conoscenza azionabile attraverso metodi statistici e computazionali innovativi.
+Sono autore di oltre `r pubs_display` articoli scientifici e creatore di diversi pacchetti R open-source, tra cui il diffusissimo [bibliometrix](https://www.bibliometrix.org) — con più di `r bibl_display` installazioni in tutto il mondo — e [TALL](https://github.com/massimoaria/tall), un ambiente interattivo per l'analisi testuale. Sono co-fondatore di [K-Synth](k-synth.qmd), spin-off accademico dell'Università degli Studi di Napoli Federico II dedicato a trasformare i dati in conoscenza azionabile attraverso metodi statistici e computazionali innovativi.
 
 Nel corso degli anni ho guidato e partecipato a numerosi programmi di ricerca nazionali e internazionali — PRIN, PNRR, EU Framework, Horizon 2020 — e sostengo attivamente la scienza aperta e la ricerca riproducibile.
 
@@ -90,5 +90,6 @@ Oltre all'ambito accademico, sono felicemente sposato con Adelaide e orgoglioso 
 - [**Curriculum Vitae**](cv.qmd) — posizioni, progetti, attività editoriali
 - [**Pubblicazioni**](publications.qmd) — articoli su rivista e monografie selezionati
 - [**Software**](software.qmd) — pacchetti R e strumenti scientifici
+- [**K-Synth Lab**](k-synth.qmd) — lo spin-off accademico di cui sono co-fondatore
 - [**Statistiche di ricerca**](statistics.qmd) — metriche live da Google Scholar e CRAN
 - [**Progetti**](projects.qmd) · [**Convegni**](conferences.qmd) · [**Didattica**](teaching.qmd) · [**Foto**](photos.qmd) · [**Contatti**](contacts.qmd)
