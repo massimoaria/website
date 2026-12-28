@@ -3,31 +3,31 @@
     "id": "Qu66YZQAAAAJ",
     "name": "Massimo Aria",
     "affiliation": "Full Professor, Department of Economics and Statistics, University of Naples, Federico II",
-    "total_cites": 35038,
-    "h_index": 46,
-    "i10_index": 129,
+    "total_cites": 36029,
+    "h_index": 47,
+    "i10_index": 131,
     "fields": ["Statistics for Social Sciences", "Multivariate Analysis", "Classification", "Bibliometrics & Science", "ML"],
     "homepage": "https://www.massimoaria.com/",
-    "coauthors": ["corrado cuccurullo", "Antonio D'Ambrosio", "Giulio Fortuna", "Anna Scandurra", "Biagio D'Aniello", "valentina della corte", "Alfonso Montella", "Carmela Iorio", "Claudia Pinelli, Ph.D.", "Fabrizia Sarto", "Alessandra Alterisio", "Antonio Celentano, DDS, LDS, GCUT, MAS, PhD", "Francesco Galante", "GR Semin", "María Guadalupe Moreno Treviño", "Giovanna Del Gaudio", "Sonia Amodio", "Rosanna Spanò", "Valeria Maselli", "Andrea Sardella", "Elena M. Varoni", "Emanuela Prato-Previde", "Julio César Salas-Alanis"],
-    "available": 8,
-    "not_available": 3
+    "coauthors": ["corrado cuccurullo", "Antonio D'Ambrosio", "Giulio Fortuna", "Anna Scandurra", "Biagio D'Aniello", "valentina della corte", "Alfonso Montella", "Carmela Iorio", "Claudia Pinelli, Ph.D.", "Alessandra Alterisio", "Fabrizia Sarto", "Antonio Celentano, DDS, LDS, GCUT, MAS, PhD", "Francesco Galante", "GR Semin", "María Guadalupe Moreno Treviño", "Giovanna Del Gaudio", "Sonia Amodio", "Rosanna Spanò", "Valeria Maselli", "Andrea Sardella", "Elena M. Varoni", "Emanuela Prato-Previde", "Julio César Salas-Alanis"],
+    "available": 10,
+    "not_available": 2
   },
   "cite_history": [
     {
       "year": 2015,
-      "cites": 118
+      "cites": 119
     },
     {
       "year": 2016,
-      "cites": 159
+      "cites": 161
     },
     {
       "year": 2017,
-      "cites": 219
+      "cites": 218
     },
     {
       "year": 2018,
-      "cites": 326
+      "cites": 327
     },
     {
       "year": 2019,
@@ -35,35 +35,35 @@
     },
     {
       "year": 2020,
-      "cites": 974
+      "cites": 988
     },
     {
       "year": 2021,
-      "cites": 1752
+      "cites": 1759
     },
     {
       "year": 2022,
-      "cites": 2796
+      "cites": 2803
     },
     {
       "year": 2023,
-      "cites": 4085
+      "cites": 4099
     },
     {
       "year": 2024,
-      "cites": 5689
+      "cites": 5703
     },
     {
       "year": 2025,
-      "cites": 7829
+      "cites": 7799
     },
     {
       "year": 2026,
-      "cites": 9654
+      "cites": 10506
     }
   ],
-  "n_pubs": 269,
-  "flagship_cites": 26650,
-  "fetched_at": "2026-12-07T06:52:40Z",
+  "n_pubs": 270,
+  "flagship_cites": 27502,
+  "fetched_at": "2026-12-28T18:11:28Z",
   "ok": true
 }
