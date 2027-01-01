@@ -3,7 +3,7 @@
     "id": "Qu66YZQAAAAJ",
     "name": "Massimo Aria",
     "affiliation": "Full Professor, Department of Economics and Statistics, University of Naples, Federico II",
-    "total_cites": 36029,
+    "total_cites": 36229,
     "h_index": 47,
     "i10_index": 131,
     "fields": ["Statistics for Social Sciences", "Multivariate Analysis", "Classification", "Bibliometrics & Science", "ML"],
@@ -23,15 +23,15 @@
     },
     {
       "year": 2017,
-      "cites": 218
+      "cites": 215
     },
     {
       "year": 2018,
-      "cites": 327
+      "cites": 328
     },
     {
       "year": 2019,
-      "cites": 500
+      "cites": 498
     },
     {
       "year": 2020,
@@ -43,11 +43,11 @@
     },
     {
       "year": 2022,
-      "cites": 2803
+      "cites": 2806
     },
     {
       "year": 2023,
-      "cites": 4099
+      "cites": 4097
     },
     {
       "year": 2024,
@@ -55,15 +55,15 @@
     },
     {
       "year": 2025,
-      "cites": 7799
+      "cites": 7795
     },
     {
       "year": 2026,
-      "cites": 10506
+      "cites": 10687
     }
   ],
-  "n_pubs": 270,
-  "flagship_cites": 27502,
-  "fetched_at": "2026-12-28T18:11:28Z",
+  "n_pubs": 269,
+  "flagship_cites": 27681,
+  "fetched_at": "2027-01-01T14:08:42Z",
   "ok": true
 }
